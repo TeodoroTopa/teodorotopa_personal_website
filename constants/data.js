@@ -18,6 +18,11 @@ const userData = {
       imgUrl: "/energy_planning_app.png"
     },
     {
+      title: "Green Context AI Blog",
+      link: "https://github.com/TeodoroTopa/green-context-engine",
+      imgUrl: "/green_context_engine.png"
+    },
+    {
       title: "Brazil Nut & Soy Production Mapping",
       link: "https://github.com/TeodoroTopa/cxl_brazilnut_mapping",
       imgUrl: "/brazil_nut_map.png"
