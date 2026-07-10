@@ -33,7 +33,8 @@ export default function EnergyAbout() {
               government databases, and uses AI to write data-grounded summaries.
               Every number in every brief traces back to a named, verifiable
               source. A human reviews and approves every post before it goes
-              live.
+              live. The pipeline currently runs once a week (Mondays), and
+              each run costs less than $0.25.
             </p>
             <p>
               The goal is to take the flood of daily energy and climate news and
